@@ -4,39 +4,134 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Estágio 10 – Biografia de Calebe</title>
-<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
 <style>
+  :root {
+    --azul-escuro: #0f2147;
+    --amarelo: #ffb800;
+    --texto: #333333;
+    --fundo: #ffffff;
+    --fundo-alt: #f8fafc;
+    --borda: #e2e8f0;
+  }
+
   * { box-sizing: border-box; }
-  body { margin:0; background:#FAFAFA; color:#333333; font-family:'Open Sans',Roboto,Arial,sans-serif; font-size:18px; line-height:1.6; }
-  header { background:#0b1f4d; color:#fff; text-align:center; padding:36px 18px; border-bottom:6px solid #f2a900; }
-  header h1 { margin:8px 0; font-size:2rem; line-height:1.25; }
-  header p { margin:4px 0; }
-  main { max-width:820px; margin:0 auto; padding:16px; }
-  h2 { color:#0b1f4d; border-left:6px solid #f2a900; padding-left:12px; margin-top:44px; line-height:1.3; font-size:1.45rem; }
-  h3 { color:#1d4ed8; margin-top:28px; line-height:1.35; font-size:1.15rem; }
-  p, li { text-align:left; }
-  .caixa { background:#fff; border:1px solid #ddd; border-top:4px solid #1d4ed8; border-radius:8px; padding:6px 18px; margin:18px 0; }
-  .destaque { background:#fff7e0; border-left:5px solid #f2a900; border-radius:6px; padding:6px 18px; margin:20px 0; }
-  table { width:100%; border-collapse:collapse; background:#fff; }
-  td { border:1px solid #ddd; padding:9px 10px; vertical-align:top; }
-  td:first-child { font-weight:700; width:34%; color:#0b1f4d; }
-  nav a { display:block; color:#1d4ed8; padding:3px 0; text-decoration:none; font-weight:600; }
-  footer { background:#0b1f4d; color:#fff; text-align:center; padding:24px 16px; margin-top:40px; font-size:.9rem; }
+  body { margin: 0; padding: 0; background: var(--fundo); color: var(--texto); font-family: 'Open Sans', Roboto, Arial, sans-serif; font-size: 18px; line-height: 1.6; }
+  
+  .pagina { max-width: 820px; margin: 0 auto; padding: 24px 18px 60px; }
+
+  .barra-topo { margin-bottom: 16px; }
+  .btn-voltar {
+    display: inline-block;
+    background-color: var(--fundo-alt);
+    color: var(--azul-escuro);
+    border: 1px solid var(--borda);
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15px;
+    transition: background-color 0.2s, border-color 0.2s;
+  }
+  .btn-voltar:hover { background-color: var(--amarelo); border-color: var(--amarelo); }
+
+  h1, h2, h3 { font-family: 'Merriweather', Lora, serif; }
+
+  header.capa {
+    background: var(--azul-escuro);
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 6px solid var(--amarelo);
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  }
+  header.capa .escola { font-size: 14px; letter-spacing: 1px; text-transform: uppercase; color: var(--amarelo); margin: 0 0 8px; font-weight: 700; }
+  header.capa h1 { margin: 8px 0; font-size: 32px; line-height: 1.25; color: #ffffff; }
+  header.capa .serie { font-size: 16px; color: #cbd5e0; font-weight: 600; margin: 10px 0 4px; }
+  header.capa .sub { font-size: 16px; color: #a0aec0; font-style: italic; margin: 4px 0 0; }
+
+  h2 { color: var(--azul-escuro); border-left: 6px solid var(--amarelo); border-bottom: 2px solid var(--borda); padding: 0 0 6px 12px; margin-top: 44px; line-height: 1.3; font-size: 26px; }
+  h3 { color: var(--azul-escuro); margin-top: 28px; margin-bottom: 8px; line-height: 1.35; font-size: 21px; }
+  p, li { text-align: left; margin-bottom: 14px; }
+  ul { padding-left: 22px; }
+
+  .caixa {
+    background: #ffffff;
+    border: 1px solid var(--borda);
+    border-top: 4px solid var(--amarelo);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 20px 0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  }
+
+  .destaque {
+    background: #fffcf0;
+    border: 1px solid #fde68a;
+    border-left: 5px solid var(--amarelo);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 24px 0;
+    color: #5f370e;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.04);
+  }
+  .destaque strong { color: #92400e; }
+
+  table { width: 100%; border-collapse: collapse; background: #ffffff; margin: 16px 0 24px; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+  td { border: 1px solid var(--borda); padding: 11px 14px; vertical-align: top; }
+  td:first-child { font-weight: 700; width: 34%; color: #ffffff; background: var(--azul-escuro); border-color: var(--azul-escuro); }
+  tr:nth-child(even) td:last-child { background: var(--fundo-alt); }
+
+  nav.caixa p { margin-top: 0; color: var(--azul-escuro); font-size: 19px; }
+  nav.caixa a { display: block; color: var(--texto); padding: 4px 0; text-decoration: none; font-weight: 600; }
+  nav.caixa a:hover { color: var(--amarelo); text-decoration: underline; }
+
+  footer {
+    margin-top: 50px;
+    border-top: 2px solid var(--borda);
+    padding-top: 20px;
+    font-size: 15px;
+    color: #718096;
+    text-align: center;
+    font-weight: 600;
+  }
+
+  @media (max-width: 600px) {
+    header.capa h1 { font-size: 26px; }
+    td:first-child { width: 38%; }
+    .pagina { padding: 15px 12px 40px; }
+  }
+
+  @media print {
+    @page { size: A4; margin: 2cm; }
+    .barra-topo { display: none; }
+    header.capa { background: transparent; color: #000; border-bottom: 2px solid #000; box-shadow: none; }
+    header.capa h1, header.capa .escola, header.capa .serie, header.capa .sub { color: #000; }
+    td:first-child { background: #eee; color: #000; border-color: #ccc; }
+    .caixa, .destaque, table { page-break-inside: avoid; box-shadow: none; }
+  }
 </style>
 </head>
 <body>
+<div class="pagina">
 
-<header>
-  <p>ESCOLA BÍBLICA “A PROFUNDIDADE DA PALAVRA DE DEUS” • IEQ CAMPO ALEGRE</p>
+<div class="barra-topo">
+  <a href="../aprofundidade.html" class="btn-voltar">← Voltar ao Acervo de Estudos</a>
+</div>
+
+<header class="capa">
+  <p class="escola">Escola Bíblica “A Profundidade da Palavra de Deus” • IEQ Campo Alegre</p>
   <h1>CALEBE<br>O homem que pediu um monte aos 85 anos</h1>
-  <p>Expedição Raízes do Avivamento • Estágio 10 (final): Mantendo a Chama</p>
-  <p>Josué 14:10-12 • 08/12/2026</p>
+  <p class="serie">Expedição Raízes do Avivamento • Estágio 10 (final): Mantendo a Chama</p>
+  <p class="sub">Josué 14:10-12 • 08/12/2026</p>
 </header>
 
 <main>
 
 <nav class="caixa">
-  <p><strong>Nesta biografia</strong></p>
+  <p><strong>Nesta biografia:</strong></p>
   <a href="#s1">1. Ficha do Personagem</a>
   <a href="#s2">2. Contexto Histórico e Geográfico</a>
   <a href="#s3">3. A Vida de Calebe, passo a passo</a>
@@ -225,5 +320,6 @@
   Expedição Raízes do Avivamento • Estágio 10
 </footer>
 
+</div>
 </body>
 </html>
