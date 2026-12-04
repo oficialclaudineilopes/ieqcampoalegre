@@ -6,14 +6,14 @@
   <title>IEQ Campo Alegre | Curitiba - PR</title>
   <style>
     :root {
-      --primary: #1e3a8a;
-      --primary-dark: #0f172a;
-      --accent: #f59e0b;
-      --accent-hover: #d97706;
-      --bg-light: #f8fafc;
+      --primary: #143861;
+      --primary-dark: #092342;
+      --accent: #C6A35E;
+      --accent-hover: #A68440;
+      --bg-light: #F7F5F0;
       --card-bg: #ffffff;
-      --text-main: #1e293b;
-      --text-muted: #64748b;
+      --text-main: #142130;
+      --text-muted: #4F5D6E;
     }
 
     * {
@@ -23,7 +23,7 @@
     }
 
     body {
-      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      font-family: 'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
       background-color: var(--bg-light);
       color: var(--text-main);
       line-height: 1.6;
@@ -74,7 +74,7 @@
     nav a {
       color: #cbd5e1;
       text-decoration: none;
-      font-size: 0.95rem;
+      font-size: 1rem;
       font-weight: 500;
       transition: color 0.2s;
     }
@@ -85,7 +85,7 @@
 
     .nav-btn-eb {
       background-color: var(--accent);
-      color: #0f172a !important;
+      color: #092342 !important;
       font-weight: 700 !important;
       padding: 8px 16px;
       border-radius: 8px;
@@ -94,12 +94,11 @@
 
     .nav-btn-eb:hover {
       background-color: var(--accent-hover);
-      transform: translateY(-2px);
     }
 
     /* Capa / Hero */
     .hero {
-      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      background: #092342;
       color: #ffffff;
       text-align: center;
       padding: 70px 20px;
@@ -113,14 +112,12 @@
 
     .hero-badge {
       display: inline-block;
-      background: rgba(245, 158, 11, 0.2);
-      color: #fcd34d;
+      background: rgba(198,163,94, 0.2);
+      color: #C6A35E;
       padding: 5px 16px;
       border-radius: 20px;
-      font-size: 0.85rem;
+      font-size: 1rem;
       font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 1px;
       margin-bottom: 16px;
     }
 
@@ -140,19 +137,18 @@
     .cta-button {
       display: inline-block;
       background-color: var(--accent);
-      color: #0f172a;
+      color: #092342;
       font-size: 1.05rem;
       font-weight: 800;
       text-decoration: none;
       padding: 14px 28px;
       border-radius: 10px;
-      box-shadow: 0 4px 15px rgba(245, 158, 11, 0.35);
+      box-shadow: 0 4px 15px rgba(198,163,94, 0.35);
       transition: all 0.2s ease;
     }
 
     .cta-button:hover {
       background-color: var(--accent-hover);
-      transform: translateY(-3px);
     }
 
     /* Container Principal */
@@ -212,18 +208,18 @@
 
     .schedule-time {
       display: inline-block;
-      background: #e2e8f0;
+      background: #E2DDD2;
       color: var(--primary-dark);
       font-weight: 700;
       padding: 4px 12px;
       border-radius: 6px;
-      font-size: 0.9rem;
+      font-size: 1rem;
       margin-bottom: 12px;
     }
 
     .schedule-card p {
       color: var(--text-muted);
-      font-size: 0.95rem;
+      font-size: 1rem;
     }
 
     /* Sobre e Localização */
@@ -239,7 +235,7 @@
       padding: 32px;
       border-radius: 12px;
       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
-      border: 1px solid #e2e8f0;
+      border: 1px solid #E2DDD2;
     }
 
     .info-box h3 {
@@ -263,7 +259,7 @@
       text-align: center;
       padding: 35px 20px;
       margin-top: 40px;
-      font-size: 0.9rem;
+      font-size: 1rem;
     }
 
     footer strong {
@@ -274,7 +270,20 @@
       .hero h1 { font-size: 2rem; }
       .nav-container { justify-content: center; text-align: center; }
     }
-  </style>
+  
+/* Identidade Raízes Profundas: leitura e acessibilidade */
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif}
+a:focus-visible{outline:3px solid #C6A35E;outline-offset:3px;box-shadow:0 0 0 6px #092342}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* Linhas curtas e contraste */
+p,li{max-width:62ch}
+p{text-align:left}
+.hero p,.intro p,.capa p,.section-title p,.schedule-card p,footer,footer p{text-align:center}
+.hero p,.intro p,.capa p,.section-title p,footer p{margin-left:auto!important;margin-right:auto!important}
+.hero-badge,.pill{color:#F3E3BC!important}
+.logo span{color:inherit}
+</style>
 </head>
 <body>
 
@@ -286,7 +295,7 @@
         <a href="#horarios">Reuniões</a>
         <a href="#sobre">Quem Somos</a>
         <a href="#localizacao">Localização</a>
-        <a href="aprofundidade/" class="nav-btn-eb">📖 Escola Bíblica</a>
+        <a href="aprofundidade.html" class="nav-btn-eb">📖 Escola Bíblica</a>
       </nav>
     </div>
   </header>
@@ -297,7 +306,7 @@
       <span class="hero-badge">Igreja do Evangelho Quadrangular</span>
       <h1>Bem-vindo à IEQ Campo Alegre</h1>
       <p>Uma família para pertencer, um lugar para crescer na fé, na comunhão e no estudo profundo da Palavra de Deus.</p>
-      <a href="aprofundidade/" class="cta-button">📖 Acessar Portal da Escola Bíblica →</a>
+      <a href="aprofundidade.html" class="cta-button">📖 Acessar Portal da Escola Bíblica →</a>
     </div>
   </section>
 
@@ -345,7 +354,7 @@
         <h3>📍 Onde Estamos</h3>
         <p><strong>Bairro Campo Alegre — Curitiba, PR</strong></p>
         <p>Venha nos fazer uma visita em um de nossos cultos semanais ou entre em contato para pedidos de oração e informações.</p>
-        <p style="margin-top: 20px; font-weight: 600; color: #1e3a8a;">💬 Dúvidas? Fale conosco presencialmente ou acompanhe nossos estudos online pela Escola Bíblica.</p>
+        <p style="margin-top: 20px; font-weight: 600; color: #143861;">💬 Dúvidas? Fale conosco presencialmente ou acompanhe nossos estudos online pela Escola Bíblica.</p>
       </div>
     </div>
 

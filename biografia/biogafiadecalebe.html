@@ -4,19 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Estágio 10 – Biografia de Calebe</title>
-<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
 <style>
   :root {
-    --azul-escuro: #0f2147;
-    --amarelo: #ffb800;
-    --texto: #333333;
+    --azul-escuro: #092342;
+    --amarelo: #C6A35E;
+    --texto: #142130;
     --fundo: #ffffff;
-    --fundo-alt: #f8fafc;
-    --borda: #e2e8f0;
+    --fundo-alt: #F7F5F0;
+    --borda: #E2DDD2;
   }
 
   * { box-sizing: border-box; }
-  body { margin: 0; padding: 0; background: var(--fundo); color: var(--texto); font-family: 'Open Sans', Roboto, Arial, sans-serif; font-size: 18px; line-height: 1.6; }
+  body { margin: 0; padding: 0; background: var(--fundo); color: var(--texto); font-family: 'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size: 18px; line-height: 1.6; }
   
   .pagina { max-width: 820px; margin: 0 auto; padding: 24px 18px 60px; }
 
@@ -30,12 +29,12 @@
     border-radius: 6px;
     text-decoration: none;
     font-weight: 700;
-    font-size: 15px;
+    font-size: 16px;
     transition: background-color 0.2s, border-color 0.2s;
   }
   .btn-voltar:hover { background-color: var(--amarelo); border-color: var(--amarelo); }
 
-  h1, h2, h3 { font-family: 'Merriweather', Lora, serif; }
+  h1, h2, h3 { font-family: Georgia,'Times New Roman',serif; }
 
   header.capa {
     background: var(--azul-escuro);
@@ -47,7 +46,7 @@
     margin-bottom: 30px;
     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
   }
-  header.capa .escola { font-size: 14px; letter-spacing: 1px; text-transform: uppercase; color: var(--amarelo); margin: 0 0 8px; font-weight: 700; }
+  header.capa .escola { font-size: 16px; color: var(--amarelo); margin: 0 0 8px; font-weight: 700; }
   header.capa h1 { margin: 8px 0; font-size: 32px; line-height: 1.25; color: #ffffff; }
   header.capa .serie { font-size: 16px; color: #cbd5e0; font-weight: 600; margin: 10px 0 4px; }
   header.capa .sub { font-size: 16px; color: #a0aec0; font-style: italic; margin: 4px 0 0; }
@@ -92,8 +91,8 @@
     margin-top: 50px;
     border-top: 2px solid var(--borda);
     padding-top: 20px;
-    font-size: 15px;
-    color: #718096;
+    font-size: 16px;
+    color: #4F5D6E;
     text-align: center;
     font-weight: 600;
   }
@@ -112,6 +111,19 @@
     td:first-child { background: #eee; color: #000; border-color: #ccc; }
     .caixa, .destaque, table { page-break-inside: avoid; box-shadow: none; }
   }
+
+/* Identidade Raízes Profundas: leitura e acessibilidade */
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif}
+a:focus-visible{outline:3px solid #C6A35E;outline-offset:3px;box-shadow:0 0 0 6px #092342}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* Linhas curtas e contraste */
+p,li{max-width:62ch}
+p{text-align:left}
+.hero p,.intro p,.capa p,.section-title p,.schedule-card p,footer,footer p{text-align:center}
+.hero p,.intro p,.capa p,.section-title p,footer p{margin-left:auto!important;margin-right:auto!important}
+.hero-badge,.pill{color:#F3E3BC!important}
+.logo span{color:inherit}
 </style>
 </head>
 <body>

@@ -4,22 +4,21 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Biografias Bíblicas - A Profundidade da Palavra de Deus</title>
-<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
 <style>
   :root { 
-    --azul-escuro: #0f2147; 
-    --amarelo: #ffb800;    
-    --texto: #333333;      
-    --fundo: #f8fafc;      
-    --borda: #e2e8f0;      
+    --azul-escuro: #092342; 
+    --amarelo: #C6A35E;    
+    --texto: #142130;      
+    --fundo: #F7F5F0;      
+    --borda: #E2DDD2;      
     --branco: #ffffff;
   }
   
   * { box-sizing: border-box; }
-  body { font-family: 'Open Sans', Roboto, Arial, sans-serif; font-size: 18px; line-height: 1.6; color: var(--texto); background: var(--fundo); margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size: 18px; line-height: 1.6; color: var(--texto); background: var(--fundo); margin: 0; padding: 0; }
   .pagina { max-width: 900px; margin: 0 auto; padding: 24px 18px 60px; }
   
-  h1, h2, h3 { font-family: 'Merriweather', Lora, serif; }
+  h1, h2, h3 { font-family: Georgia,'Times New Roman',serif; }
   
   header.capa { 
     text-align: center; 
@@ -30,11 +29,11 @@
     margin-bottom: 40px; 
     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
   }
-  header.capa .escola { font-size: 15px; letter-spacing: 1px; text-transform: uppercase; color: var(--amarelo); margin: 0 0 6px; font-weight: bold; }
+  header.capa .escola { font-size: 16px; color: var(--amarelo); margin: 0 0 6px; font-weight: bold; }
   header.capa h1 { font-size: 36px; line-height: 1.25; margin: 6px 0; color: var(--branco); }
   header.capa .sub { font-size: 18px; font-style: italic; color: #cbd5e0; margin: 10px 0 0; }
   
-  .intro { text-align: center; margin-bottom: 40px; font-size: 19px; color: #4a5568; }
+  .intro { text-align: center; margin-bottom: 40px; font-size: 19px; color: #4F5D6E; }
 
   .secao-titulo {
     color: var(--azul-escuro);
@@ -62,7 +61,6 @@
     transition: transform 0.2s, box-shadow 0.2s;
   }
   .cartao-estudo:hover {
-    transform: translateY(-3px);
     box-shadow: 0 8px 15px rgba(0,0,0,0.1);
     border-left-color: var(--amarelo);
   }
@@ -75,7 +73,7 @@
     display: inline-block;
     background-color: var(--fundo);
     color: var(--azul-escuro);
-    font-size: 14px;
+    font-size: 16px;
     font-weight: 700;
     padding: 4px 12px;
     border-radius: 20px;
@@ -85,7 +83,7 @@
   }
   
   .cartao-estudo h2 { margin: 0 0 8px 0; color: var(--azul-escuro); font-size: 24px; }
-  .cartao-estudo p.tema { font-size: 16px; color: #718096; margin: 0 0 20px 0; font-style: italic; }
+  .cartao-estudo p.tema { font-size: 16px; color: #4F5D6E; margin: 0 0 20px 0; font-style: italic; }
   
   .btn-acessar {
     display: inline-block;
@@ -99,9 +97,9 @@
     align-self: flex-start;
     transition: background-color 0.3s;
   }
-  .btn-acessar:hover { background-color: #e6a600; color: var(--azul-escuro); }
+  .btn-acessar:hover { background-color: #A68440; color: var(--azul-escuro); }
 
-  footer { margin-top: 60px; border-top: 2px solid var(--borda); padding-top: 24px; font-size: 15px; color: #718096; text-align: center; font-weight: 600; }
+  footer { margin-top: 60px; border-top: 2px solid var(--borda); padding-top: 24px; font-size: 16px; color: #4F5D6E; text-align: center; font-weight: 600; }
   
   @media (max-width: 600px) { 
     header.capa h1 { font-size: 28px; } 
@@ -110,6 +108,19 @@
   .cartao-estudo ul { margin: 0 0 20px; padding-left: 20px; font-size: 16px; }
   .cartao-estudo li { margin-bottom: 6px; }
   .cartao-estudo { scroll-margin-top: 16px; }
+
+/* Identidade Raízes Profundas: leitura e acessibilidade */
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif}
+a:focus-visible{outline:3px solid #C6A35E;outline-offset:3px;box-shadow:0 0 0 6px #092342}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* Linhas curtas e contraste */
+p,li{max-width:62ch}
+p{text-align:left}
+.hero p,.intro p,.capa p,.section-title p,.schedule-card p,footer,footer p{text-align:center}
+.hero p,.intro p,.capa p,.section-title p,footer p{margin-left:auto!important;margin-right:auto!important}
+.hero-badge,.pill{color:#F3E3BC!important}
+.logo span{color:inherit}
 </style>
 </head>
 <body>
